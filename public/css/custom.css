@@ -1,0 +1,20 @@
+body {
+    background: #e8f1fa;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.navbar {
+    background-color: #0d6efd !important;
+}
+
+.card {
+    border-radius: 10px;
+}
+
+.btn-primary {
+    background-color: #0d6efd;
+}
+
+.btn-secondary {
+    background-color: #6c8cd5;
+}
